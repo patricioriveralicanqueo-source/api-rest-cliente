@@ -1,0 +1,8 @@
+Estudiante: Patricio Rivera
+Asignatura: Taller de plataformas web
+Semana 9
+
+Repositorio GitHub: [URL pendiente]
+Video: [omitido]
+
+La API REST funciona correctamente con CRUD completo.
